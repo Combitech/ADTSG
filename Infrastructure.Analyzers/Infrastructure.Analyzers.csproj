@@ -13,7 +13,7 @@
     <RepositoryUrl>https://github.com/Combitech/ADTSG</RepositoryUrl>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <PackageReadmeFile>NUGET_README.md</PackageReadmeFile>
-    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
   </PropertyGroup>
 
   <ItemGroup>
@@ -35,7 +35,7 @@
   <ItemGroup>
     <None Include="..\Infrastructure.CodeGen\bin\$(Configuration)\netstandard2.0\Infrastructure.CodeGen.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
     <None Include="..\Infrastructure.CodeFix\bin\$(Configuration)\netstandard2.0\Infrastructure.CodeFix.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
-    <None Include="..\Infrastructure.CodeGenTypes\bin\$(Configuration)\$(TargetFramework)\Infrastructure.CodeGenTypes.dll" Pack="true" PackagePath="lib/$(TargetFramework)" Visible="false" />
+    <None Include="..\Infrastructure.Types\bin\$(Configuration)\$(TargetFramework)\Infrastructure.CodeGenTypes.dll" Pack="true" PackagePath="lib/$(TargetFramework)" Visible="false" />
   </ItemGroup>
 
   <ItemGroup>
