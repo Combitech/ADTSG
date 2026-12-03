@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>InfrastructureAnalyzers</RootNamespace>
+    <PackageId>Infrastructure.SourceGenerators</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Package for AWOS infrastructure code generation and code analyzers.</Description>
+    <Authors>Albin Sjöström</Authors>
+    <Company>Combitech AB</Company>
+    <IsPackable>true</IsPackable>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Combitech/ADTSG</RepositoryUrl>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <PackageReadmeFile>NUGET_README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infrastructure.CodeFix\Infrastructure.CodeFix.csproj" />
+    <ProjectReference Include="..\Infrastructure.CodeGen\Infrastructure.CodeGen.csproj" />
+    <ProjectReference Include="..\Infrastructure.Types\Infrastructure.CodeGenTypes.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\LICENSE.txt" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Infrastructure.CodeFix\Infrastructure.CodeFix.csproj" ReferenceOutputAssembly="false" OutputItemType="Analyzer" PrivateAssets="all" />
+    <ProjectReference Include="..\Infrastructure.CodeGen\Infrastructure.CodeGen.csproj" ReferenceOutputAssembly="false" OutputItemType="Analyzer" PrivateAssets="all" />
+    <ProjectReference Include="..\Infrastructure.Types\Infrastructure.CodeGenTypes.csproj" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\Infrastructure.CodeGen\bin\$(Configuration)\netstandard2.0\Infrastructure.CodeGen.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="..\Infrastructure.CodeFix\bin\$(Configuration)\netstandard2.0\Infrastructure.CodeFix.dll" Pack="true" PackagePath="analyzers/dotnet/cs" Visible="false" />
+    <None Include="..\Infrastructure.CodeGenTypes\bin\$(Configuration)\$(TargetFramework)\Infrastructure.CodeGenTypes.dll" Pack="true" PackagePath="lib/$(TargetFramework)" Visible="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="NUGET_README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
