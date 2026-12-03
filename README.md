@@ -1,3 +1,5 @@
+[![NuGet](https://img.shields.io/nuget/v/ADTSG)](https://www.nuget.org/packages/ADTSG)
+
 Project containing code generation for AWOS7 event driven Infrastructure.
 
 Prerequisites:
