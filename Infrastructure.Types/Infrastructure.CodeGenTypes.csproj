@@ -2,10 +2,6 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <PackageId>Infrastructure.Types</PackageId>
-    <Description>Class library for types used in code generation.</Description>
-    <Authors>Albin Sjöström</Authors>
-    <Company>Combitech AB</Company>
   </PropertyGroup>
 
 </Project>

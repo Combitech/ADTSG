@@ -2,9 +2,6 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <PackageId>Infrastructure.CodeGen</PackageId>
-    <Authors>Albin Sjöström</Authors>
-    <Company>Combitech AB</Company>
     <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
   </PropertyGroup>
 

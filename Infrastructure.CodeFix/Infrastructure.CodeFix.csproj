@@ -2,10 +2,6 @@
 
   <PropertyGroup>
     <TargetFramework>netstandard2.0</TargetFramework>
-    <PackageId>Infrastructure.CodeFix</PackageId>
-    <Description>Package for AWOS code fix providers.</Description>
-    <Authors>Albin Sjöström</Authors>
-    <Company>Combitech AB</Company>
   </PropertyGroup>
 
   <ItemGroup>
